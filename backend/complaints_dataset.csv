@@ -1,0 +1,174 @@
+text,category,priority
+No drinking water supply in T-Nagar for the past 3 days,Water,High
+Water pipe is leaking near the main junction,Water,Medium
+Drainage overflow in street 4 causing severe bad smell,Water,High
+Corporation water is muddy and yellowish,Water,Medium
+Sump is empty and no metro water supply for a week,Water,High
+Sewage water is mixing with drinking water line,Water,High
+Public tap is broken and water is wasting all day,Water,Low
+Water lorry has not visited our street this entire month,Water,Medium
+Heavy block in the underground drainage system,Water,Medium
+Storm water drain is clogged with plastic waste,Water,Low
+எங்கள் பகுதியில் இரண்டு நாட்களாக குடிநீர் வரவில்லை,Water,High
+குழாயில் கழிவுநீர் கசிவு உள்ளது சரிசெய்யவும்,Water,Medium
+குடிநீர் மிகவும் கலங்கலாகவும் துர்நாற்றத்துடனும் வருகிறது,Water,High
+தண்ணீர் குழாய் உடைந்து சாலையில் வீணாகிறது,Water,Medium
+சாக்கடை அடைத்து சாலையில் நீர் தேங்கியுள்ளது,Water,High
+குடிநீர் விநியோகம் மிகவும் குறைவாக உள்ளது,Water,Low
+மழைநீர் வடிகால் அடைக்கப்பட்டுள்ளது,Water,Medium
+engal paguthiyil thanneer varavillai udane anuppavum,Water,High
+pipe la leak aaguthu water waste aaguthu,Water,Medium
+sakkadai niraivindrathu amman nagar block aagi irukku,Water,High
+corporation thanni romba yellow color la varuthu,Water,Medium
+drainage pipe udanju road fulla smell,Water,High
+metro water varla 4 days aachu,Water,High
+thanni romba slow va varuthu,Water,Low
+drinking water la drainage mix aagirukku danger,Water,High
+Street light not working in Velachery main road,Electricity,Low
+High voltage wire cut and fallen on the street,Electricity,High
+Transformer sparked and caught fire near the bus stand,Electricity,High
+Low voltage issue destroying home appliances,Electricity,Medium
+Frequent power cuts in the evening for the past week,Electricity,Medium
+Electric pole is leaning and might fall anytime,Electricity,High
+Meter box is sparking during rain,Electricity,High
+EB bill showing incorrect massive amount,Electricity,Low
+Street lights are ON during daytime wasting energy,Electricity,Low
+Wires are hanging too low near the school zone,Electricity,High
+இரண்டு நாட்களாக மின்சாரம் இல்லை மிகவும் சிரமம்,Electricity,High
+தெரு விளக்கு எரியவில்லை இருட்டாக உள்ளது,Electricity,Low
+டிரான்ஸ்பார்மர் தீப்பிடித்து எரிகிறது உடனடியாக வரவும்,Electricity,High
+குறைந்த மின்னழுத்தம் காரணமாக பொருட்கள் பழுதாகிறது,Electricity,Medium
+மின்சார கம்பி அறுந்து விழுந்துள்ளது மிகவும் ஆபத்து,Electricity,High
+மின் கம்பம் சாய்ந்து விழும் நிலையில் உள்ளது,Electricity,High
+அடிக்கடி மின்தடை ஏற்படுகிறது,Electricity,Medium
+minsaram illai iruttaga ullathu,Electricity,Medium
+current cut aagi 2 days aachu udane action edunga,Electricity,High
+eb bill problem metre not working,Electricity,Low
+street light eriyala romba dark ah irukku,Electricity,Low
+transformer la irunthu fire varuthu danger,Electricity,High
+low voltage problem fan kooda suthala,Electricity,Medium
+wire arunthu road la kidakku makkalukku aabathu,Electricity,High
+eb pole damage aagi vizha poguthu,Electricity,High
+eb office la phone edukkave matenguranga current illai,Electricity,Medium
+Huge pothole near Anna Nagar causes accidents daily,Roads,High
+The road is completely broken and hard to drive,Roads,Medium
+Pavement occupied by illegal shops blocking walking path,Roads,Low
+Speed breaker is missing paint dangerous at night,Roads,Medium
+Road work left half done causing severe dust allergy,Roads,Medium
+Manhole cover is open in the middle of the highway,Roads,High
+Heavy traffic due to severe road damage near signal,Roads,Medium
+Mud road becomes completely unmotorable during rain,Roads,Medium
+Footpath is broken and unsafe for senior citizens,Roads,Low
+Bridge expansion joint is damaged and risky for bikers,Roads,High
+சாலையில் பெரிய குழி உள்ளது விபத்து அபாயம்,Roads,High
+சாலை மிகவும் மோசமாக உள்ளது வண்டி ஓட்ட முடியவில்லை,Roads,Medium
+சாலை வேலை பாதியிலேயே நிற்கிறது புழுதி பறக்கிறது,Roads,Low
+பள்ளம் தோண்டி அப்படியே விட்டுவிட்டார்கள்,Roads,Medium
+சாலையின் நடுவே பாதாள சாக்கடை மூடி திறந்துள்ளது,Roads,High
+வேகத்தடையில் வெள்ளை வர்ணம் இல்லை,Roads,Medium
+நடைபாதை ஆக்கிரமிக்கப்பட்டு நடப்பதற்கு இடமில்லை,Roads,Low
+salai muzhuvathum kuzhi accidents aaguthu,Roads,High
+road romba damage aagirukku vandi ota mudiyala,Roads,Medium
+tharamana salai illai full dust,Roads,Low
+speed breaker la paint illai night la theriyala,Roads,Medium
+manhole open aagi irukku yaravathu vizhundhuduvaanga,Roads,High
+platform fulla kadai potrukanga nadakka mudiyala,Roads,Low
+road potu 2 months la pesthu vandhuduchu,Roads,Medium
+pothole romba perusa irukku daily accident aaguthu,Roads,High
+Fire emergency near the central market udane vanga,Public_Safety,High
+Someone stole my bike from the parking lot,Public_Safety,Medium
+Suspicious people roaming late at night,Public_Safety,Medium
+Rowdy problem near the wine shop please help,Public_Safety,High
+Chain snatching incident happened near bus stand,Public_Safety,High
+House break-in reported in the neighborhood,Public_Safety,High
+Loud speaker noise pollution past midnight,Public_Safety,Low
+Domestic violence heard from the opposite house,Public_Safety,High
+Abandoned vehicle parked for months gathering dust,Public_Safety,Low
+Shop catching fire near the residential area,Public_Safety,High
+பகுதியில் திருட்டு நடந்துள்ளது உடனடியாக காவல்துறை தேவை,Public_Safety,High
+தீ விபத்து ஏற்பட்டுள்ளது உடனடியாக தீயணைப்பு படை வரவும்,Public_Safety,High
+செயின் பறிப்பு சம்பவம் நடந்துள்ளது பாதுகாப்பில்லை,Public_Safety,High
+இரவில் சந்தேகத்திற்கு இடமான நபர்கள் சுற்றி திரிகிறார்கள்,Public_Safety,Medium
+குடிமகன்கள் தொல்லை அதிகமாக உள்ளது,Public_Safety,Medium
+வாகனம் திருடு போய்விட்டது,Public_Safety,Medium
+அதிக சத்தத்துடன் ஸ்பீக்கர் வைக்கப்பட்டுள்ளது,Public_Safety,Low
+ingey oru accident aagirukku udane police vanga,Public_Safety,High
+thirudan ulla poonthuttan police thevai,Public_Safety,High
+chain snatching near bus stand romba bayama irukku,Public_Safety,High
+tasmac pakkatula rowdies thollai thaanga mudiyala,Public_Safety,High
+bike kanama poiduchu help pannunga,Public_Safety,Medium
+night fulla sound vaikuranga thoonga mudiyala,Public_Safety,Low
+veetula theepudichiduchu fire engine anuppunga,Public_Safety,High
+sandhegamana aatkal suthuranga safety illai,Public_Safety,Medium
+Need an ambulance immediately severe accident,Healthcare,High
+The local clinic is closed during working hours,Healthcare,Low
+Government hospital doctors are unavailable today,Healthcare,Medium
+Mosquito problem leading to severe dengue cases,Healthcare,High
+No medicines available at the Primary Health Center,Healthcare,Medium
+Stray dog bites reported multiple times in this street,Healthcare,High
+Hospital denying admission to a critical patient,Healthcare,High
+Requesting a medical camp for fever outbreak in our village,Healthcare,Medium
+கடும் காய்ச்சல் உடனடியாக ஆம்புலன்ஸ் தேவை,Healthcare,High
+மருத்துவமனையில் சரியான அடிப்படை வசதி இல்லை,Healthcare,Medium
+டெங்கு காய்ச்சல் வேகமாக பரவுகிறது கொசு மருந்து அடிக்கவும்,Healthcare,High
+அரசு மருத்துவமனையில் மருத்துவர்கள் இல்லை,Healthcare,Medium
+தெரு நாய் கடியால் குழந்தைகள் பாதிக்கப்பட்டுள்ளனர்,Healthcare,High
+ஆரம்ப சுகாதார நிலையத்தில் மருந்து தட்டுப்பாடு,Healthcare,Low
+udambu romba mudiyala hospital poganum ambulance thevai,Healthcare,High
+government primary center eppovum close dhaan,Healthcare,Low
+dengue fever athigama irukku kosu marunthu adinga,Healthcare,High
+hospital la bed illai nu solranga patient critical,Healthcare,High
+theru naai thollai athigama irukku kadikkuthu,Healthcare,High
+doctor time ku varathea illai,Healthcare,Medium
+urgent ah ratham thevai blood bank la illai,Healthcare,High
+Patient getting a severe heart attack need ambulance,Healthcare,High
+Oxygen cylinders out of stock at government hospital,Healthcare,High
+Mass food poisoning at local hostel need doctors immediately,Healthcare,High
+Government hospital staff demanding bribe for free treatment,Healthcare,Medium
+X-ray machine broken for 2 weeks in primary health center,Healthcare,Medium
+மாரடைப்பு ஏற்பட்டுள்ளது உடனடியாக ஆம்புலன்ஸ் தேவை,Healthcare,High
+கர்ப்பிணிப் பெண்ணுக்கு அவசர சிகிச்சை தேவை மருத்துவமனை மறுக்கிறது,Healthcare,High
+அரசு மருத்துவமனையில் ஆக்சிஜன் சிலிண்டர் இல்லை,Healthcare,High
+இலவச சிகிச்சைக்கு லஞ்சம் கேட்கிறார்கள்,Healthcare,Medium
+heart attack aagirukku udane ambulance anuppunga,Healthcare,High
+oxygen cylinder stock illai nu solranga,Healthcare,High
+food poison aagi niraiya peru admit aagirukanga,Healthcare,High
+x ray machine work aagala 2 weeks ah,Healthcare,Medium
+free treatment ku lanjam kekkuranga hospital la,Healthcare,Medium
+Garbage dumping near school causing health hazard,Sanitation,High
+Medical waste disposed of openly near residential area,Sanitation,High
+Public toilet is extremely unhygienic and spreading disease,Sanitation,Medium
+Garbage truck has not come for 5 days bins are overflowing,Sanitation,Medium
+Someone is burning plastic waste near the park,Sanitation,High
+Dead dog on the street causing unbearable smell,Sanitation,High
+E-waste dumped illegally on the pavement,Sanitation,Low
+குப்பைகள் தேங்கி நோய் பரவும் அபாயம் உள்ளது,Sanitation,Medium
+மருத்துவ கழிவுகள் திறந்தவெளியில் கொட்டப்படுகின்றன,Sanitation,High
+குப்பை வண்டி பல நாட்களாக வரவில்லை துர்நாற்றம் வீசுகிறது,Sanitation,Medium
+பிளாஸ்டிக் குப்பைகளை எரிப்பதால் மூச்சுத்திணறல் ஏற்படுகிறது,Sanitation,High
+தெருவில் இறந்த நாய் கிடக்கிறது அப்புறப்படுத்தவும்,Sanitation,High
+பொது கழிப்பறை மிகவும் மோசமாக உள்ளது,Sanitation,Medium
+kuppai allama romba smell health problem varuthu,Sanitation,Medium
+public toilet romba mosama irukku infection aagum,Sanitation,Medium
+kuppai vandi varala bins full aagirukku,Sanitation,Medium
+yaroo plastic waste ah erikkuranga moochu vida mudiyala,Sanitation,High
+dead dog road la irukku romba smell,Sanitation,High
+మా వీధిలో 3 రోజులుగా త్రాగునీరు రావడం లేదు,Water,High
+కుళాయిలో డ్రైనేజీ నీరు కలుస్తోంది,Water,High
+నీటి పైపు పగిలి నీరు వృధా అవుతోంది,Water,Medium
+రెండు రోజులుగా కరెంట్ లేదు చాలా ఇబ్బందిగా ఉంది,Electricity,High
+వీధి దీపాలు వెలగడం లేదు,Electricity,Low
+ట్రాన్స్‌ఫార్మర్ లో మంటలు వస్తున్నాయి వెంటనే రండి,Electricity,High
+రోడ్డు చాలా అధ్వాన్నంగా ఉంది,Roads,Medium
+రోడ్డు మీద పెద్ద గుంత ఉంది ప్రమాదం జరిగే అవకాశం ఉంది,Roads,High
+దొంగతనం జరిగింది పోలీసు సహాయం కావాలి,Public_Safety,High
+అగ్ని ప్రమాదం జరిగింది ఫైర్ ఇంజిన్ పంపండి,Public_Safety,High
+మా ప్రాంతంలో రౌడీల బెడద ఎక్కువగా ఉంది,Public_Safety,High
+తీవ్రమైన జ్వరం వెంటనే ఆంబులెన్స్ కావాలి,Healthcare,High
+ఆసుపత్రిలో సరైన సదుపాయాలు లేవు,Healthcare,Medium
+చెత్త కుండీలు నిండిపోయాయి చాలా దుర్వాసన వస్తోంది,Sanitation,Medium
+రోడ్డు మీద కుక్క చనిపోయి పడి ఉంది,Sanitation,High
+ఎవరో చెత్తను కాలుస్తున్నారు ఊపిరి ఆడటం లేదు,Sanitation,High
+maa veedhilo current ledu ventane randi,Electricity,High
+road chala darunamga undhi,Roads,Medium
+
