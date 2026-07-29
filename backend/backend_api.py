@@ -8,14 +8,14 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 import uvicorn
 import re
-import requests
 
 # ==========================================
 # 1. DATASET PREPARATION
 # ==========================================
 # Load the real dataset from our generated CSV file.
 
-csv_filename = "complaints_dataset.csv"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+csv_filename = os.path.join(BASE_DIR, "complaints_dataset.csv")
 
 print("Loading Dataset...")
 if os.path.exists(csv_filename):
@@ -61,31 +61,12 @@ print("Models trained successfully!\n")
 # GEMMA FUNCTION (ADDED)
 # ==========================================
 def generate_llm_response(user_input, category, department, priority):
-    prompt = f"""
-You are an AI-powered government grievance assistant.
-
-User Complaint:
-{user_input}
-
-Category: {category}
-Department: {department}
-Priority: {priority}
-
-Give a short, polite, professional response acknowledging the issue and assuring resolution.
-"""
-
-    try:
-        response = requests.post(
-            "http://localhost:11434/api/generate",
-            json={
-                "model": "gemma:2b",
-                "prompt": prompt,
-                "stream": False
-            }
-        )
-        return response.json()["response"]
-    except:
-        return "AI response unavailable."
+    return (
+        f"Thank you for reporting your grievance. "
+        f"Your complaint has been categorized under '{category}' and assigned to the "
+        f"{department}. It has been marked as {priority} priority. "
+        f"The concerned department will review and address the issue as soon as possible."
+    )
     
 # ==========================================
 # 3. FASTAPI BACKEND SERVER
