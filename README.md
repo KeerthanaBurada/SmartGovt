@@ -1,12 +1,10 @@
 # SmartGov AI
 
-SmartGov AI is a web application that helps citizens register government complaints more efficiently. Instead of manually selecting departments, the system uses a Machine Learning model to classify the complaint, predict its priority, and assign it to the appropriate department automatically.
-
-The application also provides an admin dashboard to monitor complaints, track department performance, and identify recurring issues.
+SmartGov AI is a machine learning-based grievance redressal system that helps automate the process of handling citizen complaints. The application classifies complaints, predicts their priority, and routes them to the appropriate government department. It also provides an admin dashboard to monitor complaints and view analytics.
 
 ## Features
 
-- Register complaints using natural language
+- Submit complaints in natural language
 - Automatic complaint classification
 - Priority prediction
 - Department assignment
@@ -15,7 +13,6 @@ The application also provides an admin dashboard to monitor complaints, track de
 - GPS location tagging
 - Duplicate complaint detection
 - Admin dashboard with analytics
-- Heatmap and hotspot analysis
 
 ## Tech Stack
 
@@ -37,21 +34,26 @@ The application also provides an admin dashboard to monitor complaints, track de
 
 ```
 SmartGovt
-│
 ├── backend
 │   ├── backend_api.py
 │   ├── complaints_dataset.csv
 │   └── requirements.txt
-│
 ├── frontend
 │   ├── src
+│   ├── public
 │   ├── package.json
-│   └── .env
-│
+│   └── vite.config.js
 └── README.md
 ```
 
-## Running the project
+## Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/KeerthanaBurada/SmartGovt.git
+cd SmartGovt
+```
 
 ### Backend
 
@@ -69,18 +71,23 @@ npm install
 npm run dev
 ```
 
-## Screenshots
+## Live Demo
 
-(Add screenshots here after deployment)
+Frontend: https://smart-gov.vercel.app
+
+Backend API: https://smartgovt.onrender.com/docs
 
 ## Future Improvements
 
-- Database integration
 - User authentication
+- Database integration
 - Email/SMS notifications
-- Better multilingual support
-- Deploy ML model separately
+- Multilingual complaint support
+- More advanced NLP models
 
----
+## Author
 
-Developed by **Keerthana Burada**
+**Keerthana Burada**
+
+- GitHub: https://github.com/KeerthanaBurada
+- LinkedIn: *(www.linkedin.com/in/keerthana-burada)*
